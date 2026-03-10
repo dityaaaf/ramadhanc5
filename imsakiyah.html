@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Jadwal Imsakiyah Ramadhan</title>
+
+<link rel="stylesheet" href="imsakiyah.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1> Jadwal Imsakiyah & Sholat</h1>
+<p>Pilih kota untuk melihat jadwal imsak dan sholat</p>
+
+</header>
+
+<main>
+
+<section class="controls">
+
+<label for="kota">Pilih Kota</label>
+
+<select id="kota">
+
+<option value="">-- Pilih Kota --</option>
+<option value="1301">Jakarta</option>
+<option value="1219">Bandung</option>
+<option value="1636">Surabaya</option>
+<option value="1415">Semarang</option>
+<option value="1204">Bogor</option>
+<option value="1206">Depok</option>
+<option value="1207">Bekasi</option>
+<option value="1505">Yogyakarta</option>
+<option value="1275">Malang</option>
+<option value="1371">Makassar</option>
+
+</select>
+
+</section>
+
+<section class="status">
+
+<p id="loading">Memuat data...</p>
+<p id="error"></p>
+
+</section>
+
+<section class="jadwal">
+
+<p class="scroll-hint">Geser tabel ➜</p>
+
+<div class="table-scroll">
+
+<table id="jadwalTable">
+
+<thead>
+
+<tr>
+<th>Tanggal</th>
+<th>Imsak</th>
+<th>Subuh</th>
+<th>Dzuhur</th>
+<th>Ashar</th>
+<th>Maghrib</th>
+<th>Isya</th>
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+<td colspan="7">Silakan pilih kota</td>
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</section>
+
+</main>
+
+<footer>
+
+<p>Ramadhan Challenge | Aditama Putra Prabaswara</p>
+
+</footer>
+
+<script src="imsakiyah.js"></script>
+
+</body>
+</html>

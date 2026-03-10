@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+
+<defs>
+
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#0f3d2e"></stop>
+<stop offset="100%" stop-color="#1b5e20"></stop>
+</linearGradient>
+
+</defs>
+
+<rect width="1600" height="900" fill="url(#bg)"></rect>
+
+<!-- Moon -->
+<circle cx="1200" cy="200" r="80" fill="#ffd54f"></circle>
+<circle cx="1230" cy="180" r="80" fill="#0f3d2e"></circle>
+
+<!-- Stars -->
+<circle cx="200" cy="150" r="3" fill="white"></circle>
+<circle cx="400" cy="80" r="2" fill="white"></circle>
+<circle cx="900" cy="120" r="2" fill="white"></circle>
+<circle cx="1400" cy="100" r="3" fill="white"></circle>
+<circle cx="700" cy="200" r="2" fill="white"></circle>
+
+<!-- Mosque silhouette -->
+<rect x="0" y="700" width="1600" height="200" fill="#0b2f24"></rect>
+
+<rect x="600" y="620" width="200" height="80" fill="#0b2f24"></rect>
+<circle cx="700" cy="620" r="60" fill="#0b2f24"></circle>
+
+<rect x="500" y="640" width="40" height="80" fill="#0b2f24"></rect>
+<rect x="860" y="640" width="40" height="80" fill="#0b2f24"></rect>
+
+</svg>
